@@ -29,11 +29,12 @@ public class Prueba {
 	        PacienteDao dao = new PacienteDao();
 
 
-	        boolean resultado = dao.crear_user(paciente);
+	        boolean resultado = dao.buscar(paciente);
 
 
 	        if(resultado) {
 	            System.out.println("Paciente guardado correctamente");
+	            
 	        } else {
 	            System.out.println("No se pudo guardar el paciente");
 	        }

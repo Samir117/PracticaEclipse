@@ -1,5 +1,7 @@
 package controlador;
 
+import java.util.List;
+
 import dao.PacienteDao;
 import modelo.Paciente;
 
@@ -13,5 +15,9 @@ public class PacienteControlador {
 	
 	public boolean crearpaciente(Paciente paicente) {
 		return dao.crear_user(paicente);
+	}
+	
+	public List<Paciente> listar() {
+		return dao.listar();
 	}
 }
